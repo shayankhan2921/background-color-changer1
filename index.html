@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>background color changer</title>
+</head>
+<style>
+    body{
+        background-color: aqua;
+    }
+    .container{
+       height: 300px;
+       width: 300px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: rgb(130, 130, 136);
+        flex-wrap: wrap;
+    }
+    .main{
+margin-top: 5%;
+border: 5px solid black;
+width: 300px;
+height: 450px;
+background-color: white;
+
+    }
+    .btn{
+        background-color: black;
+        color: white;
+        text-decoration: none;
+        border: none;
+        font-style: normal;
+        text-transform: lowercase;
+        padding: 3%;
+        border-radius: 5px;
+           margin-top: 25px;
+       
+      
+    }
+    .para{
+        font-size: 2rem;
+       display: none;
+
+    }
+
+
+</style>
+<body>
+    <center>
+    <div class="main">
+    <div class="container">
+    </div>
+     
+       <button class="btn" onclick="colorchanger()">background color changer</button>
+        <p class="para">#</p>
+       </div>
+
+       </center>
+</body>
+<script src="app.js"></script>
+</html>
